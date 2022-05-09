@@ -1,10 +1,9 @@
 # Local Dev Environment
 
-Write about your local development set-up.
+I did write alot of code before CMD. I used Atom in the past, but now I am using VS code. This was recommended to me by school, and I like it. I use the dark (visual code) theme, and the font is still default.
 
-* What code editor do you use and why? Tried any different editor?
-* What themes and fonts are you using and why?
-* Do you use any specific extensions that you find handy?
-* Did you tweak your settings.json in your code editor do enable / disable features?
-* Do you have any custom dotfiles?
-* Did you change your CLI (shell), change your prompt, create aliases?
+I tried to install a couple of extension. The ones i find handy are live server, prettier, auto rename tag and ESLint. 
+
+The one setting i changed are the brackets of code. They are now the same color when they are from the same function (open and close tag).
+
+For now I left most of my setttings default.

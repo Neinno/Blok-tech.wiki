@@ -1,8 +1,8 @@
 # Linters
 
-Write about how you implemented linters and how you researched them.
+I installed ESLint as a linter, and it is helping me preventing errors. I also took a look at stylelint, but did not yet try to install it. I did install ESLint trough the command line with NPM.
 
-* What linters did you research and why did you chose a specific linter to install into your project?
-* What formatters did you research and why did you chose a specific linter to install into your project?
-* How are your linters and formatters being used? Through NPM run script? With an extension in your code editor?
-* How did you configure the linters and what rules are you using?
+The formatter i installed is prettier. This one i installed as an extension in VS Code.
+
+
+
