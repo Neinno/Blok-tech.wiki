@@ -14,7 +14,6 @@
 
 ## Server-side
 * [Templating engine](https://github.com/Neinno/Blok-tech/wiki/templating)
-* [Application structure](https://github.com/Neinno/Blok-techwiki/structure)
 * [Database structure](https://github.com/Neinno/Blok-tech/wiki/database)
 
 ## Client-side

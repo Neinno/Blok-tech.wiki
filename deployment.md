@@ -1,7 +1,9 @@
 # Deployment
 
-Write about what deployment services you researched and how you deployed your web application.
+The two deployment methods that got recommended to me were Heroku and Digital Ocean. I decided to use Heroko because that seemed much simpler that Digital Ocean. Since I am not a very experienced developer that seemed for me the way to go.
 
-* What deployment services did you look at how did you decide what deployment service to use?
-* What did you need to set-up or configurate to get your web app up and running?
-* What errors / problems did you encouter when deploying?
+I use the follow command to push my changes to Heroku:
+
+```
+git push heroku
+```

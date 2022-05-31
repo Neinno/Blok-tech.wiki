@@ -1,10 +1,13 @@
 # Database Structure
 
-Write about you modelled your database.
+For my database I used MongoDB
 
-* What data types are you using based on your input fields?
-* How did you structure your database (datamodel)?
-* What does the document structure look like in MongoDB?
-* Did you use multiple collections?
+All my input fields are text. That gets send to the database.
 
-It can be helpful to visualize the database with diagrams or screenshots of your cluster.
+[[/wikiImages/mongo.png|database]]
+
+The ID is created by Mongo
+
+The Slug is the plate of the car. It also gets used to go to the specific car page.
+
+Kenteken, Merk, Type and Kleur are all fields that the user needs to fill in.

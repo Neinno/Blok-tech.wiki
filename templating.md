@@ -1,8 +1,7 @@
 # Templating
 
-Write about your templating engine.
+The templating engines I did research on were: Pug, EJS and handlebars. First i installed Pug because this looked like it was easy to use. I was very wrong in that. Pug allows you to write less code, but I did not really understand what i was doing. 
 
-* What templating engines did you research?
-* Why did you pick a specific templating engine?
-* What are useful features of the templating engine?
-* What additional features / plugins did you configure?
+After trying Pug I decided i wanted to use Handlebars. Handlebars allows me to write HTML like i am used to, but still gives me all  the templating features.
+
+I used partials to create myself a header that I can use on every page.

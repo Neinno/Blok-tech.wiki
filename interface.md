@@ -1,9 +1,15 @@
 # Interface
 
-Create a wireframe (lo-fi/high-fi) to sketch out how your interface should look. If you want you can also apply design and styling and create a full blown visual interface but you don't want to spend too much time creating visual designs.
+I wanted to keep it simple in my design.
 
-You'll probably want to turn your screens into a wireflow to get a feel for the flow of the application and how a user navigates your features and parts of your application.
+[[/wikiImages/design.png|Interface]]
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/workshop/sketching
-* https://cmdmethods.nl/cards/stepping-stones/design-specification
+The flow of my app is:
+You log in (I will not be creating this since it is not part of my feature.)
+You will see your list of matches (If this is empty you will see an empty state)
+Then you have a choice to create a new post, or go to your profile.
+
+On the add post you can fill in the information you need for other users to find your car.
+
+On the profile page you will find all your added cars.
+

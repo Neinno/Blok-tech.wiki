@@ -3,20 +3,25 @@
 The first step to my matching application were the job stories.
 
 ### Job story 1
-Als een gebruiker naar een specifieke auto zoekt moet hij kunnen zoeken zodat hij met de juiste kan matchen.
+If a user is looking for a specific car, he needs to be able to search.
+
 
 ### Job story 2
-De gebruikers moeten de mogelijkheid hebben om hun auto te kunnen aanbieden zodat andere gebruikers die kunnen zien.
+The user needs to be able to add their car so other people can see it.
+
 
 ### Job story 3
-Wanneer de gebruiker een post tegen komt die hem interesseerd wil hij deze kunnen opslaan zodat hij hem weer terug kan vinden.
+When a user sees a post that interests him he want to be able to safe it so he can find it in the future.
+
 
 ### Job story 4
-Wanneer de gebruiker om de applicatie wil komen moet hij inloggen zodat er een profiel gemaakt kan worden.
+When a user want to make use of the application he needs to login so he can have his own profile.
+
 
 ### Job story 5
-Wanneer de gebruiker een match heeft moet hij een bericht kunnen sturen zodat er contact gelegt kan worden tussen de twee personen.
+When a user gets a match he needs to be able to send a message to the other person.
 
-I will be focussing on job story 2. I think this will be a nice challenge, and will introduce me to many diffrent things of backend.
+
+I will be focussing on job story 2. I think this will be a nice challenge, and will introduce me to many diffrent things of backend. I want to create a form where the user can add data to the database. And show on the profile page what he added. I also want to create a specific page for each added car.
 
 
