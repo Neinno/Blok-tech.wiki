@@ -3,7 +3,6 @@
 * [Target Audience](https://github.com/Neinno/Blok-tech/wiki/audience)
 * [Job Stories](https://github.com/Neinno/Blok-tech/wiki/story)
 * [Requirements](https://github.com/Neinno/Blok-tech/wiki/requirements)
-* [Design & Styling](https://github.com/Neinno/Blok-tech/wiki/design)
 * [Interface](https://github.com/Neinno/Blok-tech/wiki/interface)
 
 ## Configuration
