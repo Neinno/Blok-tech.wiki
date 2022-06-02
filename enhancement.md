@@ -1,6 +1,5 @@
 # Progressive Enhancement
 
-Explain in your own words what a progressive enhancement is. Then document the research you did on your progressive enhancement feature. 
+A progressive enhancement is allowing everyone the basic content of the page. And give an enhanced version to users that enable them.
 
-* What examples did you find? 
-* Did you make any sketches of your progressive enhancement idea?
+I tried to connect my progressive enhancement with my chosen feature. I want to give the user an easier time filling in their form. I can achieve that by making sure some things fill in automaticly. 

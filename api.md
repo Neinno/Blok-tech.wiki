@@ -1,9 +1,13 @@
 # API's
 
-Write about what client or third party you researched and why you used specific API's for your feature.
+In the beginning I was not sure what kind of API's i wanted to use. I looked at the Intersection Observer, but that was not really what i wanted. I wanted to help the users fill in their form. So for my web API I'am using the Geolocation API. The browser will ask you to share your location. If you accept that the form will automaticly fill in your location.
 
-* What web API's did you find that could be implemented in your project?
-* What third party API's did you find that could be implemented in your project? Why did you choose your specific API? Based on documentation? Based on ease of use?
-* Did the API hav exactly the data you were looking for or did you need to combine multiple API calls?
-* How does the web API work?
-* If you are using a third-party API how does it work? Do you need extensive authentication to interact with it?
+For my third-party API i used the Kenteken API. I use this to make it even easier to fill in the form. You will have to fill in your license plate, and the API does the rest. If you do not want this, or the data is incorrect, you can always fill it in yourself. For this API to work I used an API key.
+
+
+Source Geolocation:
+https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API
+
+Source Kenteken API:
+https://overheid.io/documentatie/voertuiggegevens
+

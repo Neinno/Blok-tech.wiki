@@ -23,4 +23,3 @@
 ## Meta 
 * [Feedback](https://github.com/Neinno/Blok-tech/wiki/feedback)
 * [Process](https://github.com/Neinno/Blok-tech/wiki/process)
-* [Resources](https://github.com/Neinno/Blok-tech/wiki/resources)
