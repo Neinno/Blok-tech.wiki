@@ -6,7 +6,7 @@ Ik heb drie template engines onderzocht. Dat waren Pug, ESJ en Handlebars. Eerst
 ## Vergelijking
 | PUG                                        | EJS                                                         | Handlebars |
 | ---                               |     ---                                                     |  --- |
-| Makkelijk te lezen                   | Gebruikt veel tekens om de javascript erin te krijgen       | Gebruikt {{}} om javascript erin te krijgen    |
+| Makkelijk te lezen                   | Erg goede error handling      | Gebruikt {{}} met standaard html syntax te krijgen    |
 | Fout gevoelig                       | Lijkt veel op HTML                                          | Lijkt net als EJS veel op HTML     |
 | Heeft eigen syntax en is daarom lastig  | Makkelijk te leren                                          | Ook erg makkelijk te leren     |
 
@@ -14,3 +14,5 @@ Om minder code te hoeven schrijven heb ik gebruik gemaakt van partials. Wat ik n
 ```
 {{>header}}
 ```
+### Opzet
+[[/wikiImages/opzet.png|OpzetHandlebars]]
