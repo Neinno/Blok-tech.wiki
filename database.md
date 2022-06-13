@@ -5,6 +5,15 @@ De inputs van het form worden nu opgeslagen in de database. Al deze inputs zijn 
 
 Ik heb MongoDB gebruikt als database.
 
+## Database:
+```
+ Slug: Kenteken (string)
+ Merk: (string)
+ Type: (string)
+ Kleur: (string)
+ Locatie: (string) 
+```
+
 [[/wikiImages/mongo.png|database]]
 
 - MongoDB maakt zelf een ID voor mij aan.
