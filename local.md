@@ -1,9 +1,17 @@
 # Local Dev Environment
 
-I did write alot of code before CMD. I used Atom in the past, but now I am using VS code. This was recommended to me by school, and I like it. I use the dark (visual code) theme, and the font is still default.
+Voor mijn code editor ben ik in het eerste leerjaar als Visual Studio Code gaan gebruiken. Ik heb eerder gebruik gemaakt van Atom en Sublime Text. Mijn voorkeur gaat ook wel uit naar VSC.
 
-I tried to install a couple of extension. The ones i find handy are live server, prettier, auto rename tag and ESLint. 
+## Personalisatie
 
-The one setting i changed are the brackets of code. They are now the same color when they are from the same function (open and close tag).
+Om Visual Studio Code te personaliseren kan je veel verschillende instellingen aanpassen. Eerst ben ik naar de themas gaan kijken welke themas er allemaal standaard op VSC zitten. Ik heb ze allemaal geprobeerd, maar uiteindelijk ben ik toch terug gegaan naar wij hij default op stond (Dark +). Dit vond ik persoonelijk het fijnst om mee te werken.
 
-For now I left most of my setttings default.
+### Thema
+[[/wikiImages/themas.png|Theme]]
+
+Ook heb ik gekeken naar andere instellingen. Ik heb nu aan staan dat brackets die bij elkaar horen de zelfde kleur hebben.
+
+## Extentions
+Ik heb gekeken naar de extentions die mogelijk waren. Dat zijn:
+- Live server (Om makkelijk HTML te testen)
+- Prettier (Om alles mooi en consistent te houden)
