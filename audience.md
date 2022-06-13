@@ -1,4 +1,12 @@
 # Target Audience
 
-The audience for my matching application will be people that own a car. I will focus on a younger audience. That way these people can trade cars between each other. They can trade their car for as long as they want to.
+De gebruikers van deze applicatie zullen alleen mensen zijn die zelf een auto bezitten. Ongeveer de helft van de volwassenen in Nederland bezit een auto. De leeftijd van mensen met een auto is erg breed.
+
+### Autobezit leeftijd
+[[/wikiImages/doelgroep.png|Leeftijd_Auto]]
+
+De gebruikers waarvan ik verwacht dat zij deze applicatie zullen gebruiken zijn dus wat ouder. Toch denk ik dat dit concept toch meer jongeren zal aanspreken. Dit komt omdat hun misschien in een goedkopere auto rijden, en misschien iets groter nodig hebben voor bijvoorbeeld een vakantie.
+
+Bron:
+https://www.cbs.nl/-/media/_pdf/2017/08/nederlanders-en-hun-auto.pdf
 

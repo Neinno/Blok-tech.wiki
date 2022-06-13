@@ -1,27 +1,20 @@
 # Job Story
 
-The first step to my matching application were the job stories.
-
-### Job story 1
-If a user is looking for a specific car, he needs to be able to search.
+De eerste stap van het bedenken van mijn applicatie waren de job stories. Bij de job stories heb ik beschreven wat er allemaal in de applicatie moet komen.
 
 
-### Job story 2
-The user needs to be able to add their car so other people can see it.
+- Als een gebruiker naar een specifieke auto zoekt moet hij kunnen zoeken zodat hij met de juiste kan matchen.
+
+- De gebruikers moeten de mogelijkheid hebben om een auto te aanbieden zodat andere gebruikers die kunnen zien.
+
+- Wanneer de gebruiker een post tegen komt die hem interesseerd wil hij deze kunnen opslaan zodat hij hem weer terug kan vinden.
+
+- Wanneer de gebruiker om de applicatie wil komen moet hij inloggen zodat er een profiel gemaakt kan worden
+
+- Wanneer de gebruiker een match heeft moet hij een bericht kunnen sturen zodat er contact gelegt kan worden tussen de twee personen.
 
 
-### Job story 3
-When a user sees a post that interests him he want to be able to safe it so he can find it in the future.
-
-
-### Job story 4
-When a user want to make use of the application he needs to login so he can have his own profile.
-
-
-### Job story 5
-When a user gets a match he needs to be able to send a message to the other person.
-
-
-I will be focussing on job story 2. I think this will be a nice challenge, and will introduce me to many diffrent things of backend. I want to create a form where the user can add data to the database. And show on the profile page what he added. I also want to create a specific page for each added car.
+### Focus
+Ik ga mij tijdens dit project focussen op job story 2. Ik denk dat hier genoeg uitdaging in zit, en het geeft mij de mogelijkheid om kennis te maken met backend. Ik zal een form moeten maken die de user kan invullen, en die data naar de database moeten sturen. Ook wil ik daarbij een detail pagina maken waar de gebuiker dan naar zou kunnen navigeren.
 
 

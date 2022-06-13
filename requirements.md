@@ -1,12 +1,25 @@
 # Requirements List
 
-### The Jobstory:
-The user needs to be able to add their car so other people can see it.
+Voor de job stories die ik heb bedacht heb ik een requirements list gemaakt. Dit laat zien wat ik allemaal nodig heb om mijn concept uit te werken. Ik heb gebruik gemakt van de MoSCoW methode.
 
-### Requirements:
-Adding an image
-Add extra information (Color, type etc.)
-Adding a title (Brand)
-Be able to see what you added
-Get a specific page of what you added
-Deleting post
+## Requirements:
+
+## Must have
+- Toevoegen van de auto (formulier met alle data)
+- Toevoegen van extra informatie in heb formulier (Kleur, type, etc)
+- Zien wat je hebt toegevoegd
+
+## Should have
+- Toevoegen van plaatje
+- Verwijderen van een auto
+- Detail pagina
+
+## Could have
+- Account aanmaken
+- Profiel aanmaken
+- Updaten van je eigen profiel
+- Updaten van je toegevoegde auto
+
+## Wont have
+- Filter systeem
+- Zoek systeem
