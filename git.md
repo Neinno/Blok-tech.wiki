@@ -1,7 +1,33 @@
 # Version Control
+Voor version control ga ik Git en Github gebruiken. Via git ga ik mijn bestanden sturen naar Github. Ik ga hiervoor de terminal op MAC gebruiken. Voor iedere mijlpaal push ik mijn code naar github.
 
-To version control my application i will be using git. I use a single repository for blok tech. I commit my code with a very short message of what i changed. I usually commit after i managed to complete a goal.
+## Gebruik van github
+Ik gebruik commands om het op github te krijgen.
 
-To push to github i use the terminal on mac. The commands i use are status, add, commit, push and pull. I do not use the GUI version.
+Om te kijken in welke folder ik zit gebruik ik:
+```
+ls
+```
 
-For github i am using a personal access token. I had some merge conflicts while I was trying to setup my github. First I did not know how to fix them, but I eventually figured it out.
+Om naar de juiste folder te komen gebruik ik 
+```
+cd
+```
+
+Dit command gebruik ik om de bestanden van de huidige map toe te voegen
+```
+git add .
+```
+
+Met dit command maak ik een commit. Ook voeg je een commit message toe
+```
+git commit -m "eigen_bericht"
+```
+
+Hiermee push je alles naar Github
+```
+git push
+```
+
+Bij Github gebruik ik een personal access token. Ook had in het begin wat merge conflicts bij het pushen van mijn readme. Ik had dit op github aangepast, maar vervolgens geen git pull gedaan. Uiteindelijk heb ik dit kunnen oplossen door de changes die ik had gemaakt locaal te negeren.
+

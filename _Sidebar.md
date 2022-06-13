@@ -19,7 +19,3 @@
 * [Progressive Enhancement](https://github.com/Neinno/Blok-tech/wiki/enhancement)
 * [API's research](https://github.com/Neinno/Blok-tech/wiki/api)
 * [Client-side Component](https://github.com/Neinno/Blok-tech/wiki/component)
-
-## Meta 
-* [Feedback](https://github.com/Neinno/Blok-tech/wiki/feedback)
-* [Process](https://github.com/Neinno/Blok-tech/wiki/process)
