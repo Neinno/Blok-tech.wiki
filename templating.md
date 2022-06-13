@@ -6,7 +6,7 @@ Ik heb drie template engines onderzocht. Dat waren Pug, ESJ en Handlebars. Eerst
 ## Vergelijking
 | PUG                                        | EJS                                                         | Handlebars |
 | ---                               |     ---                                                     |  --- |
-| Makkelijk te lezen                   | Erg goede error handling      | Gebruikt {{}} met standaard html syntax te krijgen    |
+| Makkelijk te lezen                   | Erg goede error handling      | Gebruikt {{}} met standaard html syntax    |
 | Fout gevoelig                       | Lijkt veel op HTML                                          | Lijkt net als EJS veel op HTML     |
 | Heeft eigen syntax en is daarom lastig  | Makkelijk te leren                                          | Ook erg makkelijk te leren     |
 
@@ -16,3 +16,8 @@ Om minder code te hoeven schrijven heb ik gebruik gemaakt van partials. Wat ik n
 ```
 ### Opzet
 [[/wikiImages/opzet.png|OpzetHandlebars]]
+
+Bronnen:
+- Handlebars: https://www.npmjs.com/package/express-handlebars
+- EJS: https://ejs.co/
+- PUG: https://pugjs.org/api/getting-started.html

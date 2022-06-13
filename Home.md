@@ -28,4 +28,3 @@ In deze wiki beschrijf ik wat ik gedaan heb bij de lessen van project, backend e
 
 ## Meta
 * [Log](https://github.com/Neinno/Blok-tech/wiki/process)
-* [Bronnen](https://github.com/Neinno/Blok-tech/wiki/source)
