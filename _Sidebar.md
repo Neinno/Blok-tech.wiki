@@ -21,4 +21,3 @@
 
 ## Meta
 * [Log](https://github.com/Neinno/Blok-tech/wiki/process)
-* [Bronnen](https://github.com/Neinno/Blok-tech/wiki/source)

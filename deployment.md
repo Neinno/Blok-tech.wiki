@@ -24,3 +24,7 @@ Uiteindelijk heb ik ook nog de gegevens van mijn ENV bestand toegevoegd aan Hero
 
 Heroku link:
 https://matching-feature-nigel.herokuapp.com/
+
+Bronnen:
+Heroku: https://devcenter.heroku.com/articles/heroku-cli
+Digital Ocean: https://www.digitalocean.com/
