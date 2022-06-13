@@ -18,3 +18,7 @@
 ## Client-side
 * [Progressive Enhancement](https://github.com/Neinno/Blok-tech/wiki/enhancement)
 * [API's research](https://github.com/Neinno/Blok-tech/wiki/api)
+
+## Meta
+* [Log](https://github.com/Neinno/Blok-tech/wiki/process)
+* [Bronnen](https://github.com/Neinno/Blok-tech/wiki/source)
