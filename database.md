@@ -1,15 +1,13 @@
 # Database Structure
+Als ik nu mijn server start kan ik data toevoegen, en deze ook echt zien. Het probleem is dat als ik mijn server uit zet, dan is alles weer weg. Dit kan ik oplossen door een database te gebruiken.
 
-For my database I used MongoDB
+De inputs van het form worden nu opgeslagen in de database. Al deze inputs zijn strings.
 
-All my input fields are text. That gets send to the database.
+Ik heb MongoDB gebruikt als database.
 
 [[/wikiImages/mongo.png|database]]
 
-The ID is created by Mongo
+- MongoDB maakt zelf een ID voor mij aan.
+- De Slug is het zelfde als het kenteken van de auto
+- Kenteken, Merk, Type en Kleur zijn allemaal required.
 
-The Slug is the plate of the car. It also gets used to go to the specific car page.
-
-Kenteken, Merk, Type and Kleur are all fields that the user needs to fill in.
-
-All the information that is send from the form are strings.
