@@ -6,8 +6,6 @@
 
 
 ## Configuration
-- Live server (Om makkelijk HTML te testen)
-- Prettier (Om alles mooi en consistent te houden)
 - ESlint: https://eslint.org/
 - Prettier: Gedownload vanuit VSC zelf
 - Heroku: https://devcenter.heroku.com/articles/heroku-cli
