@@ -3,16 +3,16 @@ Tijdens de les van frontend heb ik gekeken naar potentiele API's die ik kan gaan
 
 ### Intersection Observer
 Als je scrolled kan ik nieuwe dingen laten zien. Hij kijkt dan of iets in beeld is.
--https://developer.mozilla.org/en-US/docs/Web/API/IntersectionObserver
+- https://developer.mozilla.org/en-US/docs/Web/API/IntersectionObserver
 
 ### Geolocation
 Om locatie op te vragen van de gebruiker.
--https://developer.mozilla.org/en-US/docs/Web/API/Geolocation
+- https://developer.mozilla.org/en-US/docs/Web/API/Geolocation
 
 
 ### Fetch
 Op data uit een API op te halen
--https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
+- https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
 
 
 ### Keuze
@@ -42,10 +42,10 @@ navigator.geolocation.getCurrentPosition(success, error);
 Voor mijn third party API heb ik gekozen voor een kenteken API. Voor nederlandse kentekens zijn er twee. Er is er een van de overheid. Hier heb je een API key voor nodig. De tweede optie is van het RDW.
 
 Kenteken Overheid
-https://overheid.io/documentatie/voertuiggegevens
+- https://overheid.io/documentatie/voertuiggegevens
 
 Kenteken RDW
-https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2
+- https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2
 
 De data van het RDW kreeg ik niet volledig werkend. Ik kon bijvoorbeeld kentekens niet vinden. De API van de overheid had alle kentekens. Ik heb dus uiteindelijk gekozen voor deze.
 

@@ -8,5 +8,5 @@ De gebruikers van deze applicatie zullen alleen mensen zijn die zelf een auto be
 De gebruikers waarvan ik verwacht dat zij deze applicatie zullen gebruiken zijn dus wat ouder. Toch denk ik dat dit concept toch meer jongeren zal aanspreken. Dit komt omdat hun misschien in een goedkopere auto rijden, en misschien iets groter nodig hebben voor bijvoorbeeld een vakantie.
 
 Bron:
-https://www.cbs.nl/-/media/_pdf/2017/08/nederlanders-en-hun-auto.pdf
+- https://www.cbs.nl/-/media/_pdf/2017/08/nederlanders-en-hun-auto.pdf
 

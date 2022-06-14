@@ -21,5 +21,5 @@ Ik heb MongoDB gebruikt als database.
 - Kenteken, Merk, Type en Kleur zijn allemaal required.
 
 Bron:
-MongoDB: https://www.mongodb.com/docs/
+- MongoDB: https://www.mongodb.com/docs/
 

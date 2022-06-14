@@ -27,4 +27,5 @@ In deze wiki beschrijf ik wat ik gedaan heb bij de lessen van project, backend e
 * [API's research](https://github.com/Neinno/Blok-tech/wiki/api)
 
 ## Meta
-* [Log](https://github.com/Neinno/Blok-tech/wiki/process)
+* [Process](https://github.com/Neinno/Blok-tech/wiki/process)
+* [Resources](https://github.com/Neinno/Blok-tech/wiki/resources)

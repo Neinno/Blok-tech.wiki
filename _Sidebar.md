@@ -20,4 +20,5 @@
 * [API's research](https://github.com/Neinno/Blok-tech/wiki/api)
 
 ## Meta
-* [Log](https://github.com/Neinno/Blok-tech/wiki/process)
+* [Process](https://github.com/Neinno/Blok-tech/wiki/process)
+* [Resources](https://github.com/Neinno/Blok-tech/wiki/resources)

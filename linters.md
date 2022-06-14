@@ -25,8 +25,8 @@ Bij het gebruiken van ESLint heb je een .eslintrc.js bestand nodig. Dit gebruik 
 Als formatter gebruik ik prettier. Dit heb ik gedownload als extention in VSC. Om deze te gebruiken doe ik CMD + Shift + P. En dan kan je je formatter gebruiken.
 
 Bronnen:
-ESlint: https://eslint.org/
-Prettier: Gedownload vanuit VSC zelf
+- ESlint: https://eslint.org/
+- Prettier: Gedownload vanuit VSC zelf
 
 
 

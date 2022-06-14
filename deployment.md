@@ -23,8 +23,8 @@ git push heroku
 Uiteindelijk heb ik ook nog de gegevens van mijn ENV bestand toegevoegd aan Heroku. Dit zorgde er uiteindelijk allemaal voor dat alles helemaal werkend was.
 
 Heroku link:
-https://matching-feature-nigel.herokuapp.com/
+- https://matching-feature-nigel.herokuapp.com/
 
 Bronnen:
-Heroku: https://devcenter.heroku.com/articles/heroku-cli
-Digital Ocean: https://www.digitalocean.com/
+- Heroku: https://devcenter.heroku.com/articles/heroku-cli
+- Digital Ocean: https://www.digitalocean.com/

@@ -29,5 +29,8 @@ Hiermee push je alles naar Github
 git push
 ```
 
-Bij Github gebruik ik een personal access token. Ook had in het begin wat merge conflicts bij het pushen van mijn readme. Ik had dit op github aangepast, maar vervolgens geen git pull gedaan. Uiteindelijk heb ik dit kunnen oplossen door de changes die ik had gemaakt locaal te negeren.
+Bij Github gebruik ik een personal access token. Ook had in het begin wat merge conflicts bij het pushen van mijn readme. Ik had dit op github aangepast, maar vervolgens geen git pull gedaan. Uiteindelijk heb ik dit kunnen oplossen door de changes die ik had locaal had weet te verwijderen.
+
+Bronnen:
+- Github commands: https://github.com/joshnh/Git-Commands
 
