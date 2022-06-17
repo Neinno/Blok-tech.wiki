@@ -59,7 +59,7 @@ Om de API werkend te krijgen heb ik gebruik gemaakt van Fetch. Fetch heb je nodi
 ### Json
 De API geeft de informatie terug als een Json. De informatie kan je uitlezen in je console, om dat te doen gebruik je fetch.
 
-```json
+```javascript
 object {
     aantal_cilinders: 3
     aantal_deuren: 5
