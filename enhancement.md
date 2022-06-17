@@ -3,7 +3,7 @@
 ### Wat is een Progressive Enhancement?
 Een Progressive Enhancement is het toevoegen van functionaliteiten. Een website is met basis functionaliteiten nog steeds bruikbaar, maar door meer toe te voegen zoals het gebruik van javascript en API's kan de gebruikerservaring verbeteren
 
-[[/wikiImages/enhance.png =500x500|Enhancement]]
+[[/wikiImages/enhance.png|width=250px|Enhancement]]
 
 ## Mijn enhancement
 Ik wil mij volledig gaan focussen op het form waar de gebruiker zijn auto moet invullen. Ik wil ervoor zorgen dat de gebruiker zo min mogelijk hoeft in te vullen. Mijn input velden zijn nu de volgende:
