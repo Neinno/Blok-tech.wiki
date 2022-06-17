@@ -61,61 +61,65 @@ De API geeft de informatie terug als een Json. De informatie kan je uitlezen in 
 
 ```json
 object {
-aantal_cilinders: 3
-aantal_deuren: 5
-aantal_wielen: 4
-aantal_zitplaatsen: 5
-as: (2) [{…}, {…}]
-brandstof: [{…}]
-breedte: 180
-bruto_bpm: 4439
-carrosserie: [{…}]
-catalogusprijs: 33115
-cilinderinhoud: 999
-code_toelichting_tellerstandoordeel: "00"
-datum_eerste_tenaamstelling_in_nederland: "20200311"
-datum_eerste_tenaamstelling_in_nederland_dt: "2020-03-11T00:00:00.000"
-datum_eerste_toelating: "2020-03-11"
-datum_eerste_toelating_dt: "2020-03-11T00:00:00.000"
-datum_tenaamstelling: "2020-03-11"
-datum_tenaamstelling_dt: "2020-03-11T00:00:00.000"
-eerste_kleur: "BLAUW"
-europese_voertuigcategorie: "M1"
-export_indicator: false
-handelsbenaming: "GOLF"
-hoogte_voertuig: "145"
-inrichting: "stationwagen"
-jaar_laatste_registratie_tellerstand: "2020"
-kenteken: "H296LB"
-kentekenplaat: "H-296-LB"
-lengte: 457
-massa_ledig_voertuig: 1200
-massa_rijklaar: 1300
-maximale_constructiesnelheid: "200"
-maximum_massa_samenstelling: 3170
-maximum_massa_trekken_ongeremd: 650
-maximum_ondersteunende_snelheid: 0
-maximum_trekken_massa_geremd: 1300
-merk: "VOLKSWAGEN"
-openstaande_terugroepactie_indicator: false
-sidecode: 10
-taxi_indicator: false
-technische_max_massa_voertuig: "1850"
-tellerstandoordeel: "Logisch"
-tenaamstellen_mogelijk: "Ja"
-toegestane_maximum_massa_voertuig: 1850
-type: "AUV"
-typegoedkeuringsnummer: "e1*2007/46*0627*40"
-uitvoering: "FM6FM6AJ019N4BFON1VL1AVR2A"
-variant: "VACDKRFX0"
-vermogen_massarijklaar: 0.07
-vervaldatum_apk: "2024-03-11"
-vervaldatum_apk_dt: "2024-03-11T00:00:00.000"
-voertuigsoort: "Personenauto"
-volgnummer_wijziging_eu_typegoedkeuring: 0
-wam_verzekerd: true
-wielbasis: 262
-zuinigheidsclassificatie: "A"
+    aantal_cilinders: 3
+    aantal_deuren: 5
+    aantal_wielen: 4
+    aantal_zitplaatsen: 5
+    as: (2)[{
+        …}, {
+        …}]
+    brandstof: [{
+        …}]
+    breedte: 180
+    bruto_bpm: 4439
+    carrosserie: [{
+        …}]
+    catalogusprijs: 33115
+    cilinderinhoud: 999
+    code_toelichting_tellerstandoordeel: "00"
+    datum_eerste_tenaamstelling_in_nederland: "20200311"
+    datum_eerste_tenaamstelling_in_nederland_dt: "2020-03-11T00:00:00.000"
+    datum_eerste_toelating: "2020-03-11"
+    datum_eerste_toelating_dt: "2020-03-11T00:00:00.000"
+    datum_tenaamstelling: "2020-03-11"
+    datum_tenaamstelling_dt: "2020-03-11T00:00:00.000"
+    eerste_kleur: "BLAUW"
+    europese_voertuigcategorie: "M1"
+    export_indicator: false
+    handelsbenaming: "GOLF"
+    hoogte_voertuig: "145"
+    inrichting: "stationwagen"
+    jaar_laatste_registratie_tellerstand: "2020"
+    kenteken: "H296LB"
+    kentekenplaat: "H-296-LB"
+    lengte: 457
+    massa_ledig_voertuig: 1200
+    massa_rijklaar: 1300
+    maximale_constructiesnelheid: "200"
+    maximum_massa_samenstelling: 3170
+    maximum_massa_trekken_ongeremd: 650
+    maximum_ondersteunende_snelheid: 0
+    maximum_trekken_massa_geremd: 1300
+    merk: "VOLKSWAGEN"
+    openstaande_terugroepactie_indicator: false
+    sidecode: 10
+    taxi_indicator: false
+    technische_max_massa_voertuig: "1850"
+    tellerstandoordeel: "Logisch"
+    tenaamstellen_mogelijk: "Ja"
+    toegestane_maximum_massa_voertuig: 1850
+    type: "AUV"
+    typegoedkeuringsnummer: "e1*2007/46*0627*40"
+    uitvoering: "FM6FM6AJ019N4BFON1VL1AVR2A"
+    variant: "VACDKRFX0"
+    vermogen_massarijklaar: 0.07
+    vervaldatum_apk: "2024-03-11"
+    vervaldatum_apk_dt: "2024-03-11T00:00:00.000"
+    voertuigsoort: "Personenauto"
+    volgnummer_wijziging_eu_typegoedkeuring: 0
+    wam_verzekerd: true
+    wielbasis: 262
+    zuinigheidsclassificatie: "A"
 }
 ```
 
