@@ -59,7 +59,8 @@ Om de API werkend te krijgen heb ik gebruik gemaakt van Fetch. Fetch heb je nodi
 ### Json
 De API geeft de informatie terug als een Json. De informatie kan je uitlezen in je console, om dat te doen gebruik je fetch.
 
-```Json
+```json
+object {
 aantal_cilinders: 3
 aantal_deuren: 5
 aantal_wielen: 4
@@ -115,6 +116,7 @@ volgnummer_wijziging_eu_typegoedkeuring: 0
 wam_verzekerd: true
 wielbasis: 262
 zuinigheidsclassificatie: "A"
+}
 ```
 
 ### De API data
