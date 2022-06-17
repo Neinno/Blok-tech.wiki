@@ -97,5 +97,5 @@ kentekenInput.addEventListener("input", fetchData);
 Eerst maak ik een variable aan zodat ik de link van de API kan veranderen. De link moet ik veranderen voor ieder kenteken. Op die manier is de value die mensen invullen in het form deel van de link. Daarna voeg ik alles bij elkaar. De variabele response is dan de hele link die nodig is om het request te maken. Ik gebruik de fetchLog om vervolgens de data in het form te krijgen.
 
 ### Resultaat
-[[/wikiImages/resultaatAPI.png|APIresult|width: 250px]]
+[[/wikiImages/resultaatAPI.png|APIresult|width 250px]]
 
