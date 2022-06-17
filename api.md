@@ -16,7 +16,11 @@ Op data uit een API op te halen
 
 
 ### Keuze
-Ik ga gebruik maken van de Geolocation API. Dit kan mij gaan helpen om het form sneller, en makkelijker te maken. Dit is dan ook gelijk progessive enhancement.
+Ik ga gebruik maken van de Geolocation API. Dit kan mij gaan helpen om het form sneller, en makkelijker te maken. Dit is dan ook gelijk progessive enhancement. Met gebruik van Geolocation ga ik de longitude en latitude opvragen van de gebruiker. Op die manier kan ik nauwkeurig de locatie bepalen en dan deze laten zien op een kaart. 
+
+Fetch ga ik gebruiker voor mijn third-party API. Dit ga gebruiken om het Json bestand uit te lezen van de API en op die manier de data te gebruiken.
+
+Intersection Observer ga ik niet gebruiken. Op de pagina's van mijn feature kan je eigenlijk bijna niet scrollen. Dan zou de intersection observer alleen gebruikt worden als er meerde auto's te vinden zijn op een pagina. Het gebruik is daarom minimaal, en zie ik geen goede functionaliteit die ik daar aan kan koppelen.
 
 Om gebruik te maken van de Geolocation heb ik de code gepakt van MDN en deze zelf aangepast naar wat ik nodig heb.
 ```javascript
