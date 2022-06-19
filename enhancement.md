@@ -5,6 +5,12 @@ Een Progressive Enhancement is het toevoegen van functionaliteiten. Een website 
 
 [[/wikiImages/enhance.png|width=750px|Enhancement]]
 
+## Onderzoek
+Ik ben gaan kijken hoe andere websites werken met progressive enhancement. Omdat ik ook een kaartje wil toevoegen met een locatie ben ik eerst naar google maps gaan kijken. Als je daar de Javascript uit zet krijg je niks te zien. Hun hebben dus geen progressive enhancement.
+<img width="650" alt="Google Maps" src="https://user-images.githubusercontent.com/34651169/174493015-c68adec6-914e-4e46-b07c-ee138928157c.png">
+
+Daarna ben ik gaan kijken naar https://www.kentekencheck.nl/. Als ik daar de javascript uit zet kan ik nog steeds alles opzoeken. De website verliest bijna niets. Het enige wat gebeurd is dat de achtergrond verdwijnt. Dit is dus een goeie manier om je applicatie te laten werken.
+
 ## Mijn enhancement
 Ik wil mij volledig gaan focussen op het form waar de gebruiker zijn auto moet invullen. Ik wil ervoor zorgen dat de gebruiker zo min mogelijk hoeft in te vullen. Mijn input velden zijn nu de volgende:
 
