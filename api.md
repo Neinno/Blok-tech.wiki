@@ -51,7 +51,7 @@ Kenteken Overheid
 Kenteken RDW
 - https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2
 
-De data van het RDW kreeg ik niet volledig werkend. Ik kon bijvoorbeeld kentekens niet vinden. De API van de overheid had alle kentekens. Ik heb dus uiteindelijk gekozen voor deze.
+De data van het RDW kreeg ik niet volledig werkend. Ik kon bijvoorbeeld kentekens niet vinden. De API van de overheid had alle kentekens. Ik heb dus uiteindelijk gekozen voor deze. Wat ik dus nu wel moest gaan gebruiken is een API key. De API van de overheid was daarom iets complexer om te gaan gebruiken
 
 ### Werking
 Om de API werkend te krijgen heb ik gebruik gemaakt van Fetch. Fetch heb je nodig om de data van de API op te halen. De volgende code is gebruikt om de API aan te roepen, en mijn progessive enhancement compleet te maken.
