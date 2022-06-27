@@ -9,7 +9,7 @@ Om Visual Studio Code te personaliseren kan je veel verschillende instellingen a
 ### Thema
 [[/wikiImages/themas.png|Theme]]
 
-Ook heb ik gekeken naar andere instellingen. Ik heb nu aan staan dat brackets die bij elkaar horen de zelfde kleur hebben.
+Ook heb ik gekeken naar andere instellingen. Ik heb nu aan staan dat brackets die bij elkaar horen de zelfde kleur hebben. Verder heb ik de settings.json niet aangepast. Ik ben nog redelijk een beginner met het gebruik van VSC, en ben langzaam nog alles aan het uitzoeken wat allemaal mogelijk is.
 
 ## Extentions
 Ik heb gekeken naar de extentions die mogelijk waren. Dat zijn:
