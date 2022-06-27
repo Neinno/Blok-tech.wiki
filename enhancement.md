@@ -28,7 +28,14 @@ De gebruiker moet een locatie invoeren, er kan dan gekeken worden hoe ver een ma
 Als Javascript niet beschikbaar is is de website nog steeds prima bruikbaar. Het form moet dan wel handmatig ingevuld worden. De locatie word nu opgehaald doormiddel van Geolocation. Dit zijn dan coördinaten. Deze coördinaten gebruik ik om een kaartje te laten zien van google maps met de locatie erbij. Doormiddel van Geolocation zijn deze precies. Als je dit zelf moet invullen word het dat niet meer.
 
 ### Locatie met Geolocation
-[[/wikiImages/locatieDetail.png|locatie]]
+[[/wikiImages/locatieDetail.png|width=450px|locatie]]
 
 ### Locatie handmatig (Zoek Amsterdam)
-[[/wikiImages/locatieAmsdam.png|locatie]]
+[[/wikiImages/locatieAmsdam.png|width=450px|locatie]]
+
+Omdat ik gebruik maak van google maps werkt het kaartje niet meer als je javascript uit zet. Ik heb hier nu een simpele fallback voor bedacht met de ```<noscript>``` tag in HTML. Als er geen script is krijg je een bericht dat je javascript moet aanzetten om het kaartje te zien, en de locatie word gegeven in de lijst met informatie.
+
+<img width="450" alt="fallback" src="https://user-images.githubusercontent.com/34651169/175975725-185a0228-c6e5-4e24-9564-b37a20f17b1d.png">
+
+
+
