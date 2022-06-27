@@ -4,6 +4,8 @@ Ook is het de bedoeling dat mijn website online staat. Nu maak ik gebruikt van L
 
 Heroku is makkelijker te gebruiken dan Digital Ocean. Je kan met je github verbinden en hebt er dan zelf weinig onderhoud aan. Digital Ocean is een stuk lastiger om te gebruiken. Ik snapte zelf niet heel goed wat je daar allemaal voor moest doen. Ik heb dus uiteindelijk voor Heroku gekozen. Ook omdat dit in de les werd voor gedaan.
 
+Waar ik tegen aan liep is dat Heroku niet meer met Github verbonden kon worden, ik moest dus zoeken naar een omweg. Ik heb dit opgelost met de Heroku command line. 
+
 Voor Heroku heb ik een procfile aangemaakt. Hier geef ik een commando mee om de server te starten.
 Inhoud procfile:
 ```
