@@ -33,9 +33,13 @@ Als Javascript niet beschikbaar is is de website nog steeds prima bruikbaar. Het
 ### Locatie handmatig (Zoek Amsterdam)
 [[/wikiImages/locatieAmsdam.png|width=450px|locatie]]
 
-Omdat ik gebruik maak van google maps werkt het kaartje niet meer als je javascript uit zet. Ik heb hier nu een simpele fallback voor bedacht met de ```<noscript>``` tag in HTML. Als er geen script is krijg je een bericht dat je javascript moet aanzetten om het kaartje te zien, en de locatie word gegeven in de lijst met informatie.
+Omdat ik gebruik maak van google maps werkt het kaartje niet meer als je javascript uit zet. Ik heb hier nu een simpele "oplossing" voor bedacht met de ```<noscript>``` tag in HTML. Als er geen script is krijg je een bericht dat je javascript moet aanzetten om het kaartje te zien. Natuurlijk is dit geen fallback, want eigenlijk laat je op dit moment niks zien. 
 
 <img width="450" alt="fallback" src="https://user-images.githubusercontent.com/34651169/175975725-185a0228-c6e5-4e24-9564-b37a20f17b1d.png">
 
+### Locatie
+De volgende stap was om ervoor te zorgen dat niet meer de longitude en latitude getoond word op de detail pagina. Dit is natuurlijk niet heel erg leesbaar. Ik ben gaan zoeken naar een manier om dit op te lossen. Ik kwam erachter dat dit het best gedaan kon worden met een API. De fallback zonder javascript is nog steeds dat het de longitude en latitude laat zien, maar zodra javascript aan staat laat ik het land zien.
+
+<img width="450" alt="locatie" src="https://user-images.githubusercontent.com/34651169/175991901-3bf01035-3f21-485a-9b29-68e08ac89a2d.png">
 
 
