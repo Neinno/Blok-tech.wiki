@@ -180,7 +180,9 @@ Eerst maak ik een variable aan zodat ik de link van de API kan veranderen. De li
 
 # Van longitude en latitude naar land | Third party API 2:
 Voor mijn herkansing van frontend wou ik graag nog even aan mijn progressive enhancement werken. De informatie die ik nu laat zien zijn longitude en latitude. Dit wou ik graag vervangen naar iets meer leesbaar. Ik ben gaan uitzoeken hoe ik dit voor elkaar kan krijgen. Ik kwam eerst bij Google uit. Google bied wel dat soort functionaliteiten, maar je hebt een credit card nodig om daar mee te starten. Aangezien ik niet in het bezit van van een credit card moest ik een alternatief gaan zoeken. Uiteindelijk ben ik uitgekomen op deze website:
+
 https://opencagedata.com/guides/how-to-determine-which-country-coordinates-are-in
+
 Dit is een API die ervoor zorgt dat longitude en latitude omgezet worden in een land. Een land is natuurlijk niet heel erg specifiek, maar het is wel iets leesbaar.
 
 Om deze API werkend te krijgen moest ik een account aanmaken op hun website. Daarna kreeg ik gratis een API key die ik kon gaan gebruiken. De code die ik heb gebruikt stond ook al op hun website, dus ik kon het aanpassen naar wat ik nodig had.
