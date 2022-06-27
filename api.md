@@ -178,3 +178,56 @@ Eerst maak ik een variable aan zodat ik de link van de API kan veranderen. De li
 ### Resultaat
 [[/wikiImages/resultaatAPI.png|width=500px|APIresult|]]
 
+# Van longitude en latitude naar land | Third party API 2:
+Voor mijn herkansing van frontend wou ik graag nog even aan mijn progressive enhancement werken. De informatie die ik nu laat zien zijn longitude en latitude. Dit wou ik graag vervangen naar iets meer leesbaar. Ik ben gaan uitzoeken hoe ik dit voor elkaar kan krijgen. Ik kwam eerst bij Google uit. Google bied wel dat soort functionaliteiten, maar je hebt een credit card nodig om daar mee te starten. Aangezien ik niet in het bezit van van een credit card moest ik een alternatief gaan zoeken. Uiteindelijk ben ik uitgekomen op deze website:
+https://opencagedata.com/guides/how-to-determine-which-country-coordinates-are-in
+Dit is een API die ervoor zorgt dat longitude en latitude omgezet worden in een land. Een land is natuurlijk niet heel erg specifiek, maar het is wel iets leesbaar.
+
+Om deze API werkend te krijgen moest ik een account aanmaken op hun website. Daarna kreeg ik gratis een API key die ik kon gaan gebruiken. De code die ik heb gebruikt stond ook al op hun website, dus ik kon het aanpassen naar wat ik nodig had.
+Ik heb eerst een paar variabelen aangemaakt.
+```javascript
+   var coords = document.getElementById("longlatt").innerHTML;
+   var coordsElement = document.getElementById("longlatt");
+   var innerCountry = document.getElementById("country");
+   var api_key = "Mijn API key";
+   var api_url = "https://api.opencagedata.com/geocode/v1/json";
+```
+Ik zorg ervoor dat de coordinaten op de pagina staan die ik wil veranderen. Deze pak ik dan met ```getElementById``` zodat ik deze kan gebruiken in de API link.
+```javascript
+var request_url = api_url
+        + "?"
+        + "key=" + api_key
+        + "&q=" + encodeURIComponent(coords)
+        + "&pretty=1"
+        + "&no_annotations=1";
+
+
+    var request = new XMLHttpRequest();
+    request.open("GET", request_url, true);
+```
+
+Nadat de link heb gebeurt de function. In deze function haal ik de locatie op. Ook heb ik in deze functie ervoor gezorgt dat de locatie getoond wordt op de detail pagina, en de coordinaten worden weggehaald.
+```javascript
+request.onload = function() {
+        var data = JSON.parse(request.responseText);
+        if (request.status === 200){ 
+            var country = "no country returned";
+            if (data.results[0].components.country != null){
+                country = data.results[0].components.country;
+                innerCountry.innerHTML = "Locatie: " + data.results[0].components.country;
+                coordsElement.style.display = "none";
+            }
+            console.log("country: " + country);
+        } else {
+            console.log("unable to geocode! Response code: " + request.status);
+            console.log("error msg: " + data.status.message);
+        }
+    };
+
+    request.onerror = function() {
+        console.log("unable to connect to server");
+    };
+    request.send();
+```
+
+Dit heb ik allemaal in een functie gezet die ik vervolgens weer aanroep. Op die manier verander ik longitude en latitude naar een land. Het is  niet de ideale oplossing, maar het maakt het een stuk meer leesbaar. 
