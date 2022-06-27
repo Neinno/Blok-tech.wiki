@@ -232,4 +232,10 @@ request.onload = function() {
     request.send();
 ```
 
-Dit heb ik allemaal in een functie gezet die ik vervolgens weer aanroep. Op die manier verander ik longitude en latitude naar een land. Het is  niet de ideale oplossing, maar het maakt het een stuk meer leesbaar. 
+Dit heb ik allemaal in een functie gezet die ik vervolgens weer aanroep. Wat ik nu in mijn console krijg is:
+```
+country: Netherlands
+```
+Vervolgens zorg ik ervoor met ```innerHTML``` dat deze informatie weer op het scherm komt.
+
+Op die manier verander ik longitude en latitude naar een land. Het is  niet de ideale oplossing, maar het maakt het een stuk meer leesbaar. 
